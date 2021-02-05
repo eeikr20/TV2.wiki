@@ -3,7 +3,7 @@
 
 
 
-## Fredag 02/05-2020
+## Fredag 02/05-2020 (Uge 5)
 **Sted**: Zoom
 
 **Tidspunkt:** 8:15
