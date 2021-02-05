@@ -1,8 +1,8 @@
 # Velkommen til logbogen.
 
-## Tirsdag - Gruppemøde uge 5
+## Tirsdag - Gruppemøde uge 5 (5/2)
 * Sted: Zoom
-* Tidspunkt: 8:15
+* Tidspunkt: 8:15 
 * Forberedelse: Udtænke en projektide
 * Dagsorden: Projektforberelse, oprettelse af GitHub og drevmappe, gruppe- og vejlederkontrakt.
 * Tilstede: Alle
