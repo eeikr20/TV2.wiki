@@ -1,7 +1,7 @@
 # Velkommen til logbogen.
 
 
-## Tirsdag - __Møde uge 6
+## Tirsdag - Møde uge 6
 * Sted: Zoom
 * Tidspunkt: 
 * Forberedelse: 
