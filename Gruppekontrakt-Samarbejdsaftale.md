@@ -1,12 +1,20 @@
 
 **Forventninger og mål for projektet**
+   
     * Vi forventer at dette projekt bliver udfordrende og lærerigt.
+   
     * Vi forventer at alle gruppemedlemmer giver deres bedste og får lavet et projekt som vi kan være stolte af. 
+  
     * Vi forventer at vi får styrket vores evner til kodning og rapportskrivning.
+  
     * Vi forventer at vi får en større forståelse for belbin roller, både i gruppen som helhed og individuelt.
+  
     * Vores mål er at lære hvordan det er at samarbejde med en virksomhed.
+   
     * Vores mål er at få nogle færdigheder vi kan bruge i fremtiden også
+ 
     * Vores mål er at lære at løse software problemstillinger.
+  
     * Vores mål er at lære at arbejde med databaser.
 
 **Hvad motiverer den enkelte til at gøre en indsats?**
