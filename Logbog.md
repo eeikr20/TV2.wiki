@@ -1,51 +1,35 @@
-Gruppelog: 
-
-Uge 6
-
-Tirsdag - Projektarbejde
-
-Sted:Zoom
-
-Tidspunkt: 
-
-Forberedelse:
-
-Dagsorden:
-
-Tilstede: 
-
-Referat:
+# Velkommen til logbogen.
 
 
-Uge 7
-
-Tirsdag - Vejledermøde
-
-Sted:Zoom
-
-Tidspunkt: 
-
-Forberedelse:
-
-Dagsorden:
-
-Tilstede: 
-
-Referat:
+## Tirsdag - __Møde uge 6
+* Sted: Zoom
+* Tidspunkt: 
+* Forberedelse: 
+* Dagsorden: 
+* Tilstede:
+* Referat: 
 
 
-Uge 8
+***
 
-Tirsdag -
+## Tirsdag - Vejledermøde uge 7
 
-Sted:Zoom
+* Sted: Zoom
+* Tidspunkt: 
+* Forberedelse: 
+* Dagsorden: 
+* Tilstede: 
+* Referat: 
 
-Tidspunkt:
+***
 
-Forberedelse:
+## Tirsdag - Vejledermøde uge 8
 
-Dagsorden:
+* Sted: Zoom
+* Tidspunkt: 
+* Forberedelse: 
+* Dagsorden:   
+* Tilstede: 
+* Referat: 
 
-Tilstede:
-
-Referat:
+***
