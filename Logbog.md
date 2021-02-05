@@ -1,12 +1,19 @@
-Gruppelog: Forslag til skabelon
+Gruppelog: 
 
 Uge 6
+
 Tirsdag - Projektarbejde
+
 Sted:Zoom
+
 Tidspunkt: 
+
 Forberedelse:
+
 Dagsorden:
+
 Tilstede: 
+
 Referat:
 
 Uge 7
