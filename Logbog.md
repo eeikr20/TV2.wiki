@@ -1,6 +1,6 @@
 # Velkommen til logbogen.
 
-## Tirsdag - Møde uge 5
+## Tirsdag - Gruppemøde uge 5
 * Sted: Zoom
 * Tidspunkt: 8:15
 * Forberedelse: Udtænke en projektide
