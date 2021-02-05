@@ -1,4 +1,17 @@
-Få feedback fra Lone
-Opsummere det vi har skrevet
-Hvornår har vi OL
-Skal kode afleveres før rapporten eller omvendt?
+**Her skriver I hvad dagsordenen er for næste gang vi mødes**
+
+
+
+
+
+
+***
+# Tirsdag 16/02-2021
+**Dagsorden**
+* Få feedback fra Lone
+* Opsummere fra vores projektforslag 
+* Spørge hvornår vi har OL 
+* Skal kode afleveres før rapporten eller omvendt?
+
+
+
