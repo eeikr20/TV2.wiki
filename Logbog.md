@@ -3,7 +3,7 @@
 
 
 
-## Fredag 02/05-2020 - vejledermøde
+## Fredag 02/05-2020
 **Sted**: Zoom
 
 **Tidspunkt:** 8:15
