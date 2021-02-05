@@ -10,16 +10,22 @@
     * Vores mål er at lære at arbejde med databaser.
 
 **Hvad motiverer den enkelte til at gøre en indsats?**
+
     * Mikkel: Jeg vil gerne forbedre mine færdigheder med programmering, især Java.
+    
     * Phu: Jeg vil udvide mine kompetencer og lære mere om SQL og JavaFX.
    
-    * Patrick: Jeg vil gerne have et bedre indblik i at arbejde med en virksomhed, som stiller nogle konkrete krav og mål der skal opfyldes. Jeg vil gerne blive bedre til projektskrivningen, specifikt til faserne før implementationen af koden. 
+    * Patrick: Jeg vil gerne have et bedre indblik i at arbejde med en virksomhed, som stiller nogle konkrete krav og mål der skal opfyldes. Jeg vil 
+      gerne blive bedre til projektskrivningen, specifikt til faserne før implementationen af koden. 
      
-    * Danny: Min motivation ligger i at kunne tage læring i form af projektskrivning, programmering og samarbejde videre til de kommende projekter. Jeg vil fokusere på at forbedre mig i forhold til at skrive kode. 
+    * Danny: Min motivation ligger i at kunne tage læring i form af projektskrivning, programmering og samarbejde videre til de kommende projekter. Jeg 
+      vil fokusere på at forbedre mig i forhold til at skrive kode. 
     
-    *Eesha: Jeg vil gerne udvikle mig i forhold til programmering og kode og generelt få en dybere forståelse for forskellige teknikker og metoder. Jeg vil også sætte fokus på at der er en god dynamik i gruppen.
+    *Eesha: Jeg vil gerne udvikle mig i forhold til programmering og kode og generelt få en dybere forståelse for forskellige teknikker og metoder. Jeg 
+     vil også sætte fokus på at der er en god dynamik i gruppen.
 
-    *Fatma: For at alle kan få mest ud af projektet, er der behov for at hvert enkelt gruppemedlem giver sit bedste. Vi har alle ansvar for at projektet bliver lærerigt. Personligt vil jeg udfordre mig selv i programmering. 
+    *Fatma: For at alle kan få mest ud af projektet, er der behov for at hvert enkelt gruppemedlem giver sit bedste. Vi har alle ansvar for at projektet 
+     bliver lærerigt. Personligt vil jeg udfordre mig selv i programmering. 
 
 
 **Arbejdstider**
