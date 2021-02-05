@@ -1,9 +1,24 @@
 # Velkommen til logbogen.
 
+***
+
+## Tirsdag 00/00-2021 (Uee)
+
+**Sted**:
+
+**Tidspunkt:** 
+
+**Fraværende:** 
+
+**Dagsorden:**
+
+**Referat:** 
 
 
 
-## Fredag 02/05-2020 (Uge 5)
+
+***
+## Fredag 02/05-2021 (Uge 5)
 **Sted**: Zoom
 
 **Tidspunkt:** 8:15
