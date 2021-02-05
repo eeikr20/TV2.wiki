@@ -87,14 +87,60 @@ Efter lockdown:
 | Dinh Phu Luu                 |               |       
 | Danny Hoang-Nguyen Ly        |               |
 
-   * Logbogen indeholder følgende:
-- Alle indkaldelser 
-- Alle referater med angivelse af hvem der var til stede og begrundelser for manglende tilstedeværelse
+   * Logbogen indeholder følgende: 
+1. Alle indkaldelser 
+2. Alle referater med angivelse af hvem der var til stede og begrundelser for manglende tilstedeværelse
 
+**Fælles versus individuelt arbejde - hvor meget? – hvornår?**
+   * Hver gang vi mødes på skolen, sætter vi alle os i samme lokale og arbejder fælles. Dette kan dog foregå på forskellige måder. Nogle gange kan vi arbejde sammen om en ting, og andre gange kan arbejdet deles op. Dog skal vi altid kunne have mulighed for kunne spørge hinanden til råds.
+   * Individuelt arbejde aftales fra gang til gang og laves hjemme.
 
+**Arbejdsdeling i forhold til skriftligt arbejde?**
+   * De forskellige afsnit i rapporten fordeles blandt gruppens medlemmer for at gøre det skriftlige arbejde effektivt. Hvilke afsnit der skal fordeles til hvem tages løbende igennem processen.
+   * Der skal også altid være mindst to medlemmer med til at skrive en del af rapporten, så der ikke ender med at være emner som kun et medlem har viden om.
 
+**Vejledermøder - hvor tit? - Forberedelse?**
+   * Der afholdes ét vejledermøde hver uge (tirsdag) for at sikre at vi altid er på rette spor.
+   * Flere / færre vejledermøder planlægges efter behov.
+   * Dagsorden skal senest laves inden fredag, så det er forberedt inden næste vejledermøde.
+   * Til vejledermøder følges dagsordenen.
+   * Gruppen har pligt til at sende en mødeindkaldelse med lokale eller kommunikationsmetode (Discord, Zoom, Teams) og link til dagsorden og spørgsmål via outlook til vejlederen senest kl. 12 dagen før materialet skal behandles.
 
+**Kursusdeltagelse og opgaveløsning - individuelt eller fælles?**
+   * Med mindre andet aftales, deltager alle gruppens medlemmer til alle forelæsninger.
+   * Så vidt muligt skrives kommentarer i koden for at gøre den så forståelig som mulig.
+   * Det forventes, at hvert gruppemedlem har læst op og fået styr på de emner vi arbejder med.
 
+**Deadlines**
+   * Uge 6: Præsentation af projektforslag
+   * Uge 11: Poster, præsentation af projektgrundlag
+   * Uge 16: Projektseminar
+   * Uge 20 : Aflevering af kode
+   * Uge 21 : Aflevering af rapport
+   * Uge 22 - 27: EKSAMEN
 
+Alle deadlines også indbyrdes aftalte deadlines overholdes. Er dette ikke muligt, skal det angives i logbogen hvorfor tidsgrænsen ikke er overholdt.
+   
+**Brug og revision af samarbejdsaftalen**
+   * Samarbejdsaftalen bruges løbende. 
+   * Aftalen tages i brug ved konflikter. 
+   * Aftalen tages op til behandling ved hver faseafslutning: Hvad aftalte vi? Hvad gjorde vi? Hvad skal vi blive ved med at gøre? Hvad skal vi holde op med at gøre? Hvad skal vi begynde at gøre?
+
+**Kontaktoplysninger**
+
+| Navn               |   Mail              |  Telefon |
+|------------------------------|---------------|------------|
+| Patrick Andersen             |  patan14@student.sdu.dk        |     22526444      |
+| Eesha Asim Choudhry Ikram    |  eeikr20@student.sdu.dk        |      50108419      |
+| Fatma Mondher Al-Beidhany    |  faalb19@student.sdu.dk      |       60814389     |
+| Mikkel Duus Normann Hansen   |   mikkh20@student.sdu.dk      |        20629271    |
+| Dinh Phu Luu                 |  diluu20@student.sdu.dk           |      24591516      |
+| Danny Hoang-Nguyen Ly        |  daly19@student.sdu.dk          |      40817106      | 
+   
+
+**Vejleder**
+| Navn               |   Mail              |  Telefon |
+|------------------------------|---------------|------------|
+| Lone Borgersen             |  lobo@mmmi.sdu.dk        |     ??????     |
 
 
