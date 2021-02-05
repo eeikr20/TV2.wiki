@@ -4,31 +4,31 @@
 
 **Forventninger og mål for projektet**
    
-    * Vi forventer at dette projekt bliver udfordrende og lærerigt.
-    * Vi forventer at alle gruppemedlemmer giver deres bedste og får lavet et projekt som vi kan være stolte af. 
-    * Vi forventer at vi får styrket vores evner til kodning og rapportskrivning.
-    * Vi forventer at vi får en større forståelse for belbin roller, både i gruppen som helhed og individuelt.
-    * Vores mål er at lære hvordan det er at samarbejde med en virksomhed.
-    * Vores mål er at få nogle færdigheder vi kan bruge i fremtiden også
-    * Vores mål er at lære at løse software problemstillinger.
-    * Vores mål er at lære at arbejde med databaser.
+   * Vi forventer at dette projekt bliver udfordrende og lærerigt.
+   * Vi forventer at alle gruppemedlemmer giver deres bedste og får lavet et projekt som vi kan være stolte af. 
+   * Vi forventer at vi får styrket vores evner til kodning og rapportskrivning.
+   * Vi forventer at vi får en større forståelse for belbin roller, både i gruppen som helhed og individuelt.
+   * Vores mål er at lære hvordan det er at samarbejde med en virksomhed.
+   * Vores mål er at få nogle færdigheder vi kan bruge i fremtiden også
+   * Vores mål er at lære at løse software problemstillinger.
+   * Vores mål er at lære at arbejde med databaser.
 
 **Hvad motiverer den enkelte til at gøre en indsats?**
 
-    * Mikkel: Jeg vil gerne forbedre mine færdigheder med programmering, især Java.
+   * Mikkel: Jeg vil gerne forbedre mine færdigheder med programmering, især Java.
     
-    * Phu: Jeg vil udvide mine kompetencer og lære mere om SQL og JavaFX.
+   * Phu: Jeg vil udvide mine kompetencer og lære mere om SQL og JavaFX.
    
-    * Patrick: Jeg vil gerne have et bedre indblik i at arbejde med en virksomhed, som stiller nogle konkrete krav og mål der skal opfyldes. Jeg vil 
+   * Patrick: Jeg vil gerne have et bedre indblik i at arbejde med en virksomhed, som stiller nogle konkrete krav og mål der skal opfyldes. Jeg vil 
       gerne blive bedre til projektskrivningen, specifikt til faserne før implementationen af koden. 
      
-    * Danny: Min motivation ligger i at kunne tage læring i form af projektskrivning, programmering og samarbejde videre til de kommende projekter. Jeg 
+   * Danny: Min motivation ligger i at kunne tage læring i form af projektskrivning, programmering og samarbejde videre til de kommende projekter. Jeg 
       vil fokusere på at forbedre mig i forhold til at skrive kode. 
     
-    * Eesha: Jeg vil gerne udvikle mig i forhold til programmering og kode og generelt få en dybere forståelse for forskellige teknikker og metoder. Jeg 
+   * Eesha: Jeg vil gerne udvikle mig i forhold til programmering og kode og generelt få en dybere forståelse for forskellige teknikker og metoder. Jeg 
      vil også sætte fokus på at der er en god dynamik i gruppen.
 
-    * Fatma: For at alle kan få mest ud af projektet, er der behov for at hvert enkelt gruppemedlem giver sit bedste. Vi har alle ansvar for at projektet 
+   * Fatma: For at alle kan få mest ud af projektet, er der behov for at hvert enkelt gruppemedlem giver sit bedste. Vi har alle ansvar for at projektet 
      bliver lærerigt. Personligt vil jeg udfordre mig selv i programmering. 
 
 
@@ -62,17 +62,34 @@ Efter lockdown:
    * Det bestræbes at minimere overflødige diskussioner, men de tillades stadig i små mængder for at gøre arbejdsdagene udholdelige.
 
 **Organisering af møder - ordstyrer - referent – logbog**
+   * Til hvert vejledermøde får ét gruppemedlem rollen som ordstyrer og en anden får rollen som referent. Rollerne som ordstyrer og referent følger det forudfremstillede skema.
+   * X’et under ”Referent” og ”Ordstyrer” indikerer hvem der får tildelt disse roller. Efter hver gang rykkes de to x’er én plads ned, så rollerne går videre:
+
    
 | Navn               |   Referant              |  Ordstyrer |
-|--------------------|-------------------------|------------|
-| Patrick Andersen        |    |      x      |
-| Eesha Asim Choudhry Ikram        | x  |            |
-| Fatma Mondher Al-Beidhany          |     |            |
-| Mikkel Duus Normann Hansen      |    |            |
-| Dinh Phu Luu        |     |            |
-| Danny Hoang-Nguyen Ly     |     |            | 
+|------------------------------|---------------|------------|
+| Patrick Andersen             |               |      x     |
+| Eesha Asim Choudhry Ikram    |    x          |            |
+| Fatma Mondher Al-Beidhany    |               |            |
+| Mikkel Duus Normann Hansen   |               |            |
+| Dinh Phu Luu                 |               |            |
+| Danny Hoang-Nguyen Ly        |               |            | 
    
+   * Hver eneste møde beskrives i gruppens logbog. Både vejledermøder og arbejdsmøder. Hver arbejdsdag betragtes som mindst et arbejdsmøde. Rollen som 
+     logbogs-skriver følger det forudfremstillede skema:
 
+| Navn               |   Logbog                |
+|------------------------------|---------------|
+| Patrick Andersen             |               |
+| Eesha Asim Choudhry Ikram    |    x          | 
+| Fatma Mondher Al-Beidhany    |               |    
+| Mikkel Duus Normann Hansen   |               |    
+| Dinh Phu Luu                 |               |       
+| Danny Hoang-Nguyen Ly        |               |
+
+   * Logbogen indeholder følgende:
+- Alle indkaldelser 
+- Alle referater med angivelse af hvem der var til stede og begrundelser for manglende tilstedeværelse
 
 
 
