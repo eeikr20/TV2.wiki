@@ -2,7 +2,7 @@
 
 ***
 
-## Tirsdag 00/00-2021 (Uee)
+## Tirsdag 00/00-2021 (Uge)
 
 **Sted**:
 
