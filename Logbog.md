@@ -26,9 +26,9 @@
 **Fraværende:** Ingen 
 
 **Dagsorden:**
-Projektforberelse, oprettelse af GitHub og drevmappe, gruppe- og vejlederkontrakt.
+Projektforberelse, oprettelse af GitHub og drevmappe, gruppe- og vejlederkontrakt, Projektforslag.
 
 **Referat:** 
-Vi har oprettet grupper på diverse platforme for at kunne kommunikere bedre og været alle punkter igennem på dagsorden.
+Vi har oprettet grupper på diverse platforme for at kunne kommunikere bedre og været alle punkter igennem på dagsorden. Første version af Projektforslaget blev udarbejdet og sendt til Lone.
 
 
