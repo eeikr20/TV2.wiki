@@ -6,7 +6,7 @@
 
 
 ***
-# Tirsdag 16/02-2021
+# Tirsdag 8/02-2021
 **Dagsorden**
 * Få feedback fra Lone
 * Opsummere fra vores projektforslag 
