@@ -8,7 +8,7 @@
 * Projektforslag laves færdig (afgrænsning, kravspecifikation)
 * Planlæggelse af inceptionsfasen.  
 * Dagsorden sendes til Lone senest kl 16.
-* I dagsorden inkludere vi hvem der er ordfører og referent, til hvert møde. 
+* I dagsorden inkludere vi hvem der er ordfører og referent til hvert møde. 
 
 
 ***
