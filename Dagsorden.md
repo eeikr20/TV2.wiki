@@ -11,7 +11,7 @@
 * Få feedback fra Lone
 * Opsummere fra vores projektforslag 
 * Spørge hvornår vi har OL 
-* Skal kode afleveres før rapporten eller omvendt?
+* Skal kode afleveres før rapporten eller omvendt: Det hele afleveres sammen i uge 21.
 
 
 
