@@ -25,7 +25,12 @@
 
 **Dagsorden:** Projektforslaget fremlægges foran klassen, feedback fra grupper og Lone. Problemstillingen skal afgrænses.
 
-**Referat:** Har hørt de andre gruppers projektforslag, snakket med Lone, problemstillingen blev afgrænset.  
+**Referat:** Møde med Lone 10-14
+Den 16/02-2021 afslutter vi take off fasen. Vi går ind i inceptionsfasen. Vi skal lave en overordnet kravspecifikation(Use case). Prioritere kravene med MoSCoW.
+Planlægge inceptionsfasen
+Postersession d. 16 marts
+Funktionelle krav og ikke funktionelle krav
+Før tirsdag d. 16 februar: godkendelse af projektforslag og planlæggelse af inceptionsfasen
 
 
 ***
