@@ -23,9 +23,9 @@
 
 **Fraværende:** Ingen 
 
-**Dagsorden:** Problemstillingen skal afgrænses
+**Dagsorden:** Projektforslaget fremlægges foran klassen, feedback fra grupper og Lone. Problemstillingen skal afgrænses.
 
-**Referat:** Har hørt de andre gruppers projektforslag, snakket med Lone, 
+**Referat:** Har hørt de andre gruppers projektforslag, snakket med Lone, problemstillingen blev afgrænset.  
 
 
 ***
