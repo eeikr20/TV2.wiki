@@ -2,7 +2,13 @@
 
 
 
-
+***
+# Fredag 12/02-2021
+**Dagsorden**
+* Projektforslag laves færdig (afgrænsning, kravspecifikation)
+* Planlæggelse af inceptionsfasen.  
+* Dagsorden sendes til Lone senest kl 16.
+* I dagsorden inkludere vi hvem der er ordfører og referent, til hvert møde. 
 
 
 ***
@@ -10,7 +16,7 @@
 **Dagsorden**
 * Få feedback fra Lone
 * Opsummere fra vores projektforslag: Lone gerne vil have at vi i vores dagsorden til vejledermødet inkludere hvad vi gjorde sidst, og om der har været udfordringer.  
-* Spørge hvornår vi har OL 
+* Spørge hvornår vi har OL: ol begynder i marts måned.  
 * Skal kode afleveres før rapporten eller omvendt: Det hele afleveres sammen i uge 21.
 
 
