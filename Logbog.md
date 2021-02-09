@@ -14,7 +14,19 @@
 
 **Referat:** 
 
+***
 
+Tirsdag 00/00-2021 (Uge 6)
+
+**Sted**: Zoom
+
+**Tidspunkt:** 8:15
+
+**Fraværende:** Ingen 
+
+**Dagsorden:** Problemstillingen skal afgrænses
+
+**Referat:** Har hørt de andre gruppers projektforslag, snakket med Lone, 
 
 
 ***
@@ -30,5 +42,7 @@ Projektforberelse, oprettelse af GitHub og drevmappe, gruppe- og vejlederkontrak
 
 **Referat:** 
 Vi har oprettet grupper på diverse platforme for at kunne kommunikere bedre og været alle punkter igennem på dagsorden. Første version af Projektforslaget blev udarbejdet og sendt til Lone.
+
+
 
 
