@@ -15,6 +15,21 @@
 **Referat:** 
 
 ***
+
+Fredag 12/02-2021 (Uge 6)
+
+**Sted**: Discord
+
+**Tidspunkt: 8:15 
+
+**Fraværende:** ingen 
+
+**Dagsorden:** 
+
+**Referat:** Projektforslag lavet færdig, Planlægning af inceptionsfasen, Arbejdet med belbinsroller.
+
+
+***
 ## Tirsdag 09/02-2021 (Uge 6)
 
 **Sted**: Zoom
