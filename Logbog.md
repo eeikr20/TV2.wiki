@@ -16,7 +16,7 @@
 
 ***
 
-##Fredag 12/02-2021 (Uge 6)
+## Fredag 12/02-2021 (Uge 6)
 
 **Sted**: Discord
 
