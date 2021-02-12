@@ -16,11 +16,11 @@
 
 ***
 
-Fredag 12/02-2021 (Uge 6)
+##Fredag 12/02-2021 (Uge 6)
 
 **Sted**: Discord
 
-**Tidspunkt: 8:15 
+**Tidspunkt:** 8:15 
 
 **Fraværende:** ingen 
 
