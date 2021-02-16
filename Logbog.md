@@ -12,8 +12,8 @@
 
 **Dagsorden:** Vejledermøde med Lone (feedback til Projektforsklag), Start på Inceptionsfasen. 
 
-**Referat:** Der blev arbejdet med Lones feedback, Der blev også arbejdet en del med inceptionsdokumentet. Få lavet en ny titel på dansk
-Fagtermer: producenter, adminstratore, systemadminstratore, consumer osv… ( hvis vi kalder termerne noget andet som editer osv, så skriv lige et sted hvad sammenligning)
+**Referat:** Der blev arbejdet med Lones feedback, Der blev også arbejdet en del med inceptionsdokumentet. Vi skal få lavet en ny titel på dansk
+Fagtermer: producenter, adminstratore, systemadminstratore, consumer osv… ( hvis vi kalder termerne noget andet som editer osv, så skriv lige et sted sammenligning/gloser)
 systemadminstrator og EPG - ønsker vi det under målgruppe.
 Vi vil undersøge og sammenligne med imdb, men imdb er ikke helt et credit management system 
 Hvis vi har spørgsmål så skrive dem ned til TV2, så vi kan lave opgaven bedre. Find ud af alt det man ikke ved. 6.4 -> Det skal opklares ved hjælp af en samtale med TV2.
