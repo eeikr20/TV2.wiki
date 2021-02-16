@@ -4,8 +4,8 @@
 # Fredag 19/02-2021
 **Dagsorden**
 * Vi mødes kl 8:15
-* Status (Hvor lang er vi? Hvad fik vi lavet sidst?)
-* Belbin rapport (Laver belbin-gruppeprofil til rapporten)
+* Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
+* Belbin rapport (Lave belbin-gruppeprofil til rapporten)
 * Hvis der er tid kan vi arbejde videre på inceptionsdokumentet. 
 
 ***
