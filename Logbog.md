@@ -2,17 +2,17 @@
 
 ***
 
-## ###dag 00/00-2021 (Uge#)
+## ###dag 16/02-2021 (Uge 7)
 
-**Sted**:
+**Sted**: Discord 
 
-**Tidspunkt:** 
+**Tidspunkt:** 10:45
 
-**Fraværende:** 
+**Fraværende:** Ingen 
 
-**Dagsorden:**
+**Dagsorden:** Vejledermøde med Lone (feedback til Projektforsklag), Start på Inceptionsfasen. 
 
-**Referat:** 
+**Referat:** Der blev arbejdet med Lones feedback, Der blev også arbejdet en del med inceptionsdokumentet. 
 
 ***
 
