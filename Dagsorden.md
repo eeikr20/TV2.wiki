@@ -3,9 +3,9 @@
 
 # Tirsdag 16/02-2021
 **Dagsorden til vejledermøde**
-Snake om belbin
 
 Referent: Eesha Ikram, Ordstyrer: Patrick Andersen
+* Snake om belbin
 * Punkt 6.4, Hvordan skal vi forstå det.  
 * Igangsættelse af inceptionsfasen.  
 * Få feedback fra Lone (projektforslag med afgrænsning)
