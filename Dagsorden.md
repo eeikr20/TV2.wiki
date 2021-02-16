@@ -3,6 +3,7 @@
 
 # Tirsdag 16/02-2021
 **Dagsorden til vejledermøde**
+Snake om belbin
 
 Referent: Eesha Ikram, Ordstyrer: Patrick Andersen
 * Punkt 6.4, Hvordan skal vi forstå det.  
