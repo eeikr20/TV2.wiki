@@ -2,7 +2,7 @@
 
 ***
 
-## ###dag 16/02-2021 (Uge 7)
+## Tirsdag 16/02-2021 (Uge 7)
 
 **Sted**: Discord 
 
