@@ -5,12 +5,12 @@
 **Dagsorden til vejledermøde**
 
 Referent: Eesha Ikram, Ordstyrer: Patrick Andersen
-* status
+* Status
 * Få feedback fra Lone (projektforslag med afgrænsning)
-* Snake om belbin
+* Snakke om belbin
 * Punkt 6.4, Hvordan skal vi forstå det.  
 * Igangsættelse af inceptionsfasen.  
-* kommene arbejde
+* kommende arbejde
 * næste møde
 
 ***
