@@ -1,5 +1,14 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Tirsdag 23/02-2021
+**Dagsorden**
+* Vi mødes kl ?
+* Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
+* Arbejde på inceptionsdokumentet 
+* ??? 
+
+
+***
 
 # Fredag 19/02-2021
 **Dagsorden**
