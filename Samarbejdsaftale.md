@@ -127,7 +127,8 @@ Alle deadlines også indbyrdes aftalte deadlines overholdes. Er dette ikke mulig
    * Aftalen tages op til behandling ved hver faseafslutning: Hvad aftalte vi? Hvad gjorde vi? Hvad skal vi blive ved med at gøre? Hvad skal vi holde op med at gøre? Hvad skal vi begynde at gøre?
 
 **Belbin gruppeprofil**
-https://docs.google.com/document/d/15Pb363m_2jYhkpYd8De9krMoKgEgOP1B6jhLeryysxY/edit?usp=sharing 
+
+*https://docs.google.com/document/d/15Pb363m_2jYhkpYd8De9krMoKgEgOP1B6jhLeryysxY/edit?usp=sharing* 
 
 **Kontaktoplysninger**
 
