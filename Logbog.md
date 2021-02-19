@@ -2,6 +2,21 @@
 
 ***
 
+## Fredag 19/02-2021 (Uge 7)
+
+**Sted**: Discord
+
+**Tidspunkt:** 8:15 
+
+**Fraværende:** ingen 
+
+**Dagsorden:**
+Belbin, projektforslag færdig, Dagsorden til vejledermødet.
+
+**Referat:** 
+Der er blevet lavet en Belbin gruppeprofill, Projektforslaget er færdiggjort (Med hensyn til Lones kommentar), Der er blevet lavet dagsorden til næste vejledermøde med Lone.
+
+
 ## Tirsdag 16/02-2021 (Uge 7)
 
 **Sted**: Discord 
