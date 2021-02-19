@@ -1,11 +1,15 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
 # Tirsdag 23/02-2021
-**Dagsorden**
+**Dagsorden til vejledermøde**
+
+Referent: Fatma Mondher, Ordstyrer: Eesha Ikram
 * Vi mødes kl ?
 * Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
 * Arbejde på inceptionsdokumentet 
 * ??? 
+* Kommende arbejde 
+* Næste Møde
 
 
 ***
