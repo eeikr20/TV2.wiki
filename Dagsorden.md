@@ -4,10 +4,10 @@
 **Dagsorden til vejledermøde**
 
 Referent: Fatma Mondher, Ordstyrer: Eesha Ikram
-* Vi mødes kl ?
+* Vi mødes kl 10:00
 * Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
-* Arbejde på inceptionsdokumentet 
-* ??? 
+* Feedback på projektforslaget  
+* Belbin Gruppeprofil 
 * Kommende arbejde 
 * Næste Møde
 
