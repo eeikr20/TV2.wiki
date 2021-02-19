@@ -68,9 +68,9 @@ Efter lockdown:
    
 | Navn               |   Referant              |  Ordstyrer |
 |------------------------------|---------------|------------|
-| Patrick Andersen             |               |      x     |
-| Eesha Asim Choudhry Ikram    |    x          |            |
-| Fatma Mondher Al-Beidhany    |               |            |
+| Patrick Andersen             |               |            |
+| Eesha Asim Choudhry Ikram    |               |      x     |
+| Fatma Mondher Al-Beidhany    |    x          |            |
 | Mikkel Duus Normann Hansen   |               |            |
 | Dinh Phu Luu                 |               |            |
 | Danny Hoang-Nguyen Ly        |               |            | 
@@ -126,6 +126,9 @@ Alle deadlines også indbyrdes aftalte deadlines overholdes. Er dette ikke mulig
    * Aftalen tages i brug ved konflikter. 
    * Aftalen tages op til behandling ved hver faseafslutning: Hvad aftalte vi? Hvad gjorde vi? Hvad skal vi blive ved med at gøre? Hvad skal vi holde op med at gøre? Hvad skal vi begynde at gøre?
 
+** Belbin gruppeprofil
+https://docs.google.com/document/d/15Pb363m_2jYhkpYd8De9krMoKgEgOP1B6jhLeryysxY/edit?usp=sharing 
+
 **Kontaktoplysninger**
 
 | Navn               |   Mail              |  Telefon |
@@ -141,6 +144,6 @@ Alle deadlines også indbyrdes aftalte deadlines overholdes. Er dette ikke mulig
 **Vejleder**
 | Navn               |   Mail              |  Telefon |
 |------------------------------|---------------|------------|
-| Lone Borgersen             |  lobo@mmmi.sdu.dk        |     ??????     |
+| Lone Borgersen             |  lobo@mmmi.sdu.dk        |     55507941     |
 
 
