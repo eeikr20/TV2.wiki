@@ -2,20 +2,20 @@
 
 ## Tirsdag 23/02-2021 (Uge 8)
 
-**Sted**: Discord
+**Sted**: Discord / Teams 
 
-**Tidspunkt:** 10:00 
+**Tidspunkt:** 10:00 til gruppemøde / 11:15 til vejledermødet (ordstyrer: Eesha).
 
 **Fraværende:** Mikkel (pga. anfald)
 
 **Dagsorden:**
 Status, projektforslag, Spørgsmål til TV2, Belbin gruppeprofil, Kommende arbejde.
 
-**Referat til vejledermødet:** 
+**Referat til vejledermødet (Fatma):** 
 * Mødet: Vi kan få ordstyreren til at dele punkter ud til alle, så alle siger noget. 
 * Status: Vi har lavet projektforslaget færdigt (med nye opdateringer), Vi har prøvet på at lave en Belbin gruppeprofil.
 * Projektforslag: Lone synes det er et godt projektforslag, og det kan indsættes i inceptionsfasen. (Lone telefonnummer starter med 65). Vi har lavet en fin afgrænsning, Vi kalder det funktioner men det er det ikke allesammen. Det vi har stående i problemstillingen er det på virksomhedsniveau, og ned ved kravene er vi på brugerniveau. Kravspecifikation er lidt supplerende til MosCow, den er lidt unødvendig. Vi får lang flere krav længere i projektet. Prøv at lave en vision til systemet, hvad er det, hvad skal det kunne og hvordan kommer det til at se ud (Dette kunne være godt i inceptionsdokumentet.  Motivation kan virke som en indledning til inceptionsdokumentet. Titlen skal laves om, så vi ikke indrager database (også nede i produktbeskrivelsen), vi skal tænke på det som et helt system, databasen er kun en del af det
-* Spørgsmål til TV2: Vi har forstået problemet på denne måde er det korrekt? Hvad er aktørerne mål med systemet?, Lone foreslår at vi spørger ind til interresenterne (er der andre interessenter end brugere og aktører), Hun vil give os feedback på spørgsmål til TV2, hvis vi sender spørgsmålene på Fredag. Vi skal have en repræsentant til at stille vores spørgsmål. Vi får 45 minutter til at side med andre grupper og stille spørgsmål til TV2, dernæst kommer vi ud i breakout rooms, hvor vi diskutere i gruppen om vi har fået svar på spørgsmål og om vi har fået nye spørgmål, dernæst kommer vi ind til mødet med TV2 igen og stiller resterende spørgsmål. Der er ikke vejledermøde i næste uge, det erstattes med virksomhedsmødet. 
+* Spørgsmål til TV2: Vi har forstået problemet på denne måde er det korrekt? Hvad er aktørerne mål med systemet?, Lone foreslår at vi spørger ind til interresenterne (er der andre interessenter end brugere og aktører), Hun vil give os feedback på spørgsmål til TV2, hvis vi sender spørgsmålene på Fredag. Vi skal have en repræsentant til at stille vores spørgsmål. Vi får 45 minutter til at være med andre grupper og stille spørgsmål til TV2, dernæst kommer vi ud i breakout rooms, hvor vi diskutere i gruppen om vi har fået svar på spørgsmål og om vi har fået nye spørgmål, dernæst kommer vi ind til mødet med TV2 igen og stiller resterende spørgsmål. Der er ikke vejledermøde i næste uge, det erstattes med virksomhedsmødet. 
 * Belbin gruppeprofil feedback: Uddybe hvad vi mener med rolle nr. 2 og 3. Vi skal træde i karakter og finde vores svagheder. det kan måske virke som om at fordi vi mangler en opstarter, dog får vi lavet vores arbejde til tiden. vi kan tage det op på et senere tidspunkt, og se om vi er blevet forhindret.
 * Kommende arbejde: Vi tænker på at arbejde med brugsmønstermodellen, Vi skal arbejde med elicitering af kravene. Vi kan lave en indledende systemafgrænsning (Hvad skal systemet bruges til, hvem skal bruge dem og hvorfor), derefter skal vi identificere vores aktører. Vi skal finde aktørerne og finde ud af hvad deres roller er (hvad vil de og hvorfor vil de det). Skal vi tage hensyn til andre interessenter, hvad skal kunne se i systemet/ hvad skal de kunne med systemet. Skal de være brugere eller skal der sikres andet. Når alt dette er gennemtænkt, er vi måske i mål med en kravmodellering. 
 
