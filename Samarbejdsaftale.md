@@ -69,9 +69,9 @@ Efter lockdown:
 | Navn               |   Referant              |  Ordstyrer |
 |------------------------------|---------------|------------|
 | Patrick Andersen             |               |            |
-| Eesha Asim Choudhry Ikram    |               |      x     |
-| Fatma Mondher Al-Beidhany    |    x          |            |
-| Mikkel Duus Normann Hansen   |               |            |
+| Eesha Asim Choudhry Ikram    |               |            |
+| Fatma Mondher Al-Beidhany    |               |      x     |
+| Mikkel Duus Normann Hansen   |    x          |            |
 | Dinh Phu Luu                 |               |            |
 | Danny Hoang-Nguyen Ly        |               |            | 
    
@@ -81,8 +81,8 @@ Efter lockdown:
 | Navn               |   Logbog                |
 |------------------------------|---------------|
 | Patrick Andersen             |               |
-| Eesha Asim Choudhry Ikram    |    x          | 
-| Fatma Mondher Al-Beidhany    |               |    
+| Eesha Asim Choudhry Ikram    |               | 
+| Fatma Mondher Al-Beidhany    |     x         |    
 | Mikkel Duus Normann Hansen   |               |    
 | Dinh Phu Luu                 |               |       
 | Danny Hoang-Nguyen Ly        |               |
@@ -145,6 +145,6 @@ Alle deadlines også indbyrdes aftalte deadlines overholdes. Er dette ikke mulig
 **Vejleder**
 | Navn               |   Mail              |  Telefon |
 |------------------------------|---------------|------------|
-| Lone Borgersen             |  lobo@mmmi.sdu.dk        |     55507941     |
+| Lone Borgersen             |  lobo@mmmi.sdu.dk        |     65507941     |
 
 
