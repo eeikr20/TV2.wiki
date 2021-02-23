@@ -46,7 +46,7 @@ Der er blevet lavet en Belbin gruppeprofill, Projektforslaget er færdiggjort (M
 
 **Dagsorden:** Vejledermøde med Lone (feedback til Projektforsklag), Start på Inceptionsfasen. 
 
-**Referat:** Der blev arbejdet med Lones feedback, Der blev også arbejdet en del med inceptionsdokumentet. Vi skal få lavet en ny titel på dansk
+**Referat til vejledermøde (Eesha):** Der blev arbejdet med Lones feedback, Der blev også arbejdet en del med inceptionsdokumentet. Vi skal få lavet en ny titel på dansk
 Fagtermer: producenter, adminstratore, systemadminstratore, consumer osv… ( hvis vi kalder termerne noget andet som editer osv, så skriv lige et sted sammenligning/gloser)
 systemadminstrator og EPG - ønsker vi det under målgruppe.
 Vi vil undersøge og sammenligne med imdb, men imdb er ikke helt et credit management system 
