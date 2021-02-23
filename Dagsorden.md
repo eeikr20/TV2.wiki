@@ -1,5 +1,13 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Fredag 26/02-2021
+**Dagsorden**
+* Vi mødes kl 8:15
+* Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
+* Færdiggøre spørgsmål til TV2 og sende til Lone for feedback. 
+* Hvis der er tid kan vi arbejde videre på inceptionsdokumentet. 
+
+***
 # Tirsdag 23/02-2021
 **Dagsorden til vejledermøde**
 
