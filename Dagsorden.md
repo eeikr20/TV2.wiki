@@ -5,7 +5,6 @@
 # Tirsdag 01/03-2021
 **Dagsorden**
 
-Referent: Mikkel, Ordstyrer: Fatma Mondher
 * Vi mødes kl 10:00
 * Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
 * Møde med TV2!
