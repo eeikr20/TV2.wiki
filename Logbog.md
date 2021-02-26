@@ -1,5 +1,19 @@
 # Velkommen til logbogen.
 
+## Fredag 26/02-2021 (Uge 8)
+
+**Sted**: Discord
+
+**Tidspunkt:** 8:15 
+
+**Fraværende:** ingen 
+
+**Dagsorden:**
+Spørgsmål til TV2.
+
+**Referat:** 
+Der blev skrevet spørgsmål ned til TV2. Spørgsmålene blev sendt til Lone for feedback.
+
 ## Tirsdag 23/02-2021 (Uge 8)
 
 **Sted**: Discord / Teams 
