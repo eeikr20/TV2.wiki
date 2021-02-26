@@ -1,9 +1,9 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
-***
-# Tirsdag 23/02-2021
-**Dagsorden til vejledermøde**
 
+***
+# Tirsdag 01/03-2021
+**Dagsorden til vejledermøde**
 Referent: Mikkel, Ordstyrer: Fatma Mondher
 * Vi mødes kl 8:00
 * Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
@@ -11,8 +11,10 @@ Referent: Mikkel, Ordstyrer: Fatma Mondher
 * Kommende arbejde 
 * Næste Møde
 
+***
 # Fredag 26/02-2021
 **Dagsorden**
+
 * Vi mødes kl 8:15
 * Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
 * Færdiggøre spørgsmål til TV2 og sende til Lone for feedback. 
