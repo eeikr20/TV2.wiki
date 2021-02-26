@@ -6,7 +6,7 @@
 
 **Tidspunkt:** 10:00 til gruppemøde / 11:15 til vejledermødet (ordstyrer: Eesha).
 
-**Fraværende:** Mikkel (pga. anfald)
+**Fraværende:** Mikkel (pga. reeksamen)
 
 **Dagsorden:**
 Status, projektforslag, Spørgsmål til TV2, Belbin gruppeprofil, Kommende arbejde.
