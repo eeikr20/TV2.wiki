@@ -2,9 +2,10 @@
 
 
 ***
-# Tirsdag 01/03-2021
+# Tirsdag 02/03-2021
 **Dagsorden**
 
+Repræsentant: Mikkel
 * Vi mødes kl 10:00
 * Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
 * Møde med TV2!
