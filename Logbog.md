@@ -1,5 +1,19 @@
 # Velkommen til logbogen.
 
+## Tirsdag 2/03-2021 (Uge 9)
+
+**Sted**: Discord / Zoom 
+
+**Tidspunkt:** 10:00 til gruppemøde / 10:45 til virksomhedsmøde med TV2 (repræsentant: Mikkel).
+
+**Fraværende:** Ingen 
+
+**Dagsorden:**
+Spørgsmål til tv2 (indarbejde Lones feedback), deltage i virksomhedsmødet, inceptionsdokumentet.
+
+**Referat:** 
+Før mødet blev der kigget på spørgsmålene (prioriterer rækkefølge osv).
+
 ## Fredag 26/02-2021 (Uge 8)
 
 **Sted**: Discord
