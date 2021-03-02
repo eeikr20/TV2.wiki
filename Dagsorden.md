@@ -6,7 +6,7 @@
 
 * Vi mødes kl 8:15
 * Status (Hvor langt er vi? Hvad fik vi lavet sidst?) 
-* Der arbejdes på inceptionsdokumentet. 
+* Der arbejdes på inceptionsdokumentet. (Vi undersøger eksisterende hjemmesider som rotten tomatoes og IMDB) 
 * Skrive dagsorden til vejledermødet d. 9/03 og sende til Lone. 
 
 
