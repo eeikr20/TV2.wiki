@@ -1,6 +1,6 @@
 # Velkommen til logbogen.
 
-## Tirsdag 2/03-2021 (Uge 9)
+## Tirsdag 02/03-2021 (Uge 9)
 
 **Sted**: Discord / Zoom 
 
@@ -116,7 +116,7 @@ Før tirsdag d. 16 februar: godkendelse af projektforslag og planlæggelse af in
 
 
 ***
-## Fredag 02/05-2021 (Uge 5)
+## Fredag 02/02-2021 (Uge 5)
 **Sted**: Zoom
 
 **Tidspunkt:** 8:15
