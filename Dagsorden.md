@@ -7,6 +7,7 @@
 * Vi mødes kl 8:15
 * Status (Hvor langt er vi? Hvad fik vi lavet sidst?) 
 * Der arbejdes på inceptionsdokumentet. 
+* Skrive dagsorden til vejledermødet d.9/03 og sende til Lone. 
 
 
 ***
