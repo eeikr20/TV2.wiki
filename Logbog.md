@@ -9,10 +9,10 @@
 **Fraværende:** Ingen 
 
 **Dagsorden:**
-Spørgsmål til tv2 (indarbejde Lones feedback), deltage i virksomhedsmødet, inceptionsdokumentet.
+Spørgsmål til tv2 (indarbejde Lones feedback), deltage i virksomhedsmødet, inceptionsdokumentet. 
 
 **Referat:** 
-Før mødet blev der kigget på spørgsmålene (prioriterer rækkefølge osv).
+Før mødet blev der kigget på spørgsmålene (prioriterer rækkefølge osv). Efter mødet blev der arbejdet videre på inceptionsdokumentet. 
 
 ## Fredag 26/02-2021 (Uge 8)
 
