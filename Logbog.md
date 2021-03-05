@@ -1,5 +1,19 @@
 # Velkommen til logbogen.
 
+## Fredag 05/03-2021 (Uge 9)
+
+**Sted**: Discord
+
+**Tidspunkt:** 8:15 
+
+**Fraværende:** ingen 
+
+**Dagsorden:**
+Inceptionsdokument.
+
+**Referat:** 
+Der blev arbejdet med inceptionsdokumentet, der blev skrevet dagsorden til vejledermødet på tirsdag.
+
 ## Tirsdag 02/03-2021 (Uge 9)
 
 **Sted**: Discord / Zoom 
