@@ -7,6 +7,7 @@ Referent: Mikkel Duus, Ordstyrer: Fatma Mondher
 * Vi mødes kl 10:00
 * Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
 * Hvordan gik mødet med TV2 og hvad fik vi ud af det.
+* Hvad er kritisk resici?
 * Kommende arbejde? 
 * Næste Møde
 
