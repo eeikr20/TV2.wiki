@@ -10,6 +10,7 @@ Referent: Mikkel Duus, Ordstyrer: Fatma Mondher
 * Hvad er kritisk risici?
 * Hvad kan der skrives under prioritering?
 * Kommende arbejde. 
+* Til 2. udgave af journal 4 må vi der bruge det udleverede brugsmønster diagram fra journal 5 eller vil det være plagiat
 * Næste Møde
 
 
