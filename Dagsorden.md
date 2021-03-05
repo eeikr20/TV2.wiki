@@ -1,4 +1,15 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
+***
+# Tirsdag 09/03-2021
+**Dagsorden**
+
+Referent: Mikkel Duus, Ordstyrer: Fatma Mondher
+* Vi mødes kl 10:00
+* Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
+* Hvordan gik mødet med TV2 og hvad fik vi ud af det.
+* Kommende arbejde? 
+* Næste Møde
+
 
 ***
 # Fredag 05/03-2021
