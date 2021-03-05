@@ -4,12 +4,13 @@
 **Dagsorden**
 
 Referent: Mikkel Duus, Ordstyrer: Fatma Mondher
-* Vi mødes kl 10:00
+* Vi mødes kl 
 * Status (Hvor langt er vi? Hvad fik vi lavet sidst?)
-* Inceptionsdokumentet
 * Hvordan gik mødet med TV2 og hvad fik vi ud af det.
-* Hvad er kritisk resici?
-* Kommende arbejde? 
+* Inceptionsdokumentet.
+* Hvad er kritisk risici?
+* Hvad kan der skrives under prioritering?
+* Kommende arbejde. 
 * Næste Møde
 
 
