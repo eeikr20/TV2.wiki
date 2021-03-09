@@ -1,5 +1,19 @@
 # Velkommen til logbogen.
 
+## Fredag 09/03-2021 (Uge 10)
+
+**Sted**: Discord/Teams
+
+**Tidspunkt:** 10:45 
+
+**Fraværende:** ingen 
+
+**Dagsorden:**
+Vejledermøde, Inceptionsdokument.
+
+**Referat:** 
+
+
 ## Fredag 05/03-2021 (Uge 9)
 
 **Sted**: Discord
