@@ -11,7 +11,7 @@
 **Dagsorden:**
 Vejledermøde, Inceptionsdokument.
 
-**Referat:** Vi snakkede med vores vejleder omkring vores Reviews, og om hvordan det kommer til at foregå. Så valgte vi hvem der skulle være producere og reviewere. Derefter arbejde vi videre med inceptionsdokument.
+**Referat:** Vi snakkede med vores vejleder omkring vores Reviews, og om hvordan det kommer til at foregå. Så valgte vi hvem der skulle være producere og reviewere. Derefter arbejdede vi videre med inceptionsdokumentet.
 
 
 ## Fredag 05/03-2021 (Uge 9)
