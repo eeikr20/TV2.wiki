@@ -4,7 +4,7 @@
 
 **Sted**: Discord/Teams
 
-**Tidspunkt:** 10:45 
+**Tidspunkt:** 10:45 til gruppemøde / 11:00 til vejledermøde.
 
 **Fraværende:** ingen 
 
