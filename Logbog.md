@@ -1,6 +1,18 @@
 # Velkommen til logbogen.
 
-## Tirsdag 09/03-2021 (Uge 10)
+## Torsdag 11/03-2021 (Uge 10)
+
+**Sted**: Discord
+
+**Tidspunkt:** 14:15 .
+
+**Fraværende:** ingen 
+
+**Dagsorden:**
+Færdiggøre inceptionsdokumentet.
+
+**Referat:**
+Der var fokus på at færdiggøre inceptionsdokumentet.  
 
 **Sted**: Discord/Teams
 
