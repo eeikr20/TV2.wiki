@@ -1,5 +1,15 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Onsdag 17/03-2021
+**Dagsorden**
+
+* Vi mødes kl 12:15
+* Der arbejdes på feedback fra reviewerne og vejleder.
+* Eventuelt planlægges et møde til Torsdag for at færdiggøre inceptionsdokumentet. 
+
+***
+
+
 # Torsdag 11/03-2021
 **Dagsorden**
 
