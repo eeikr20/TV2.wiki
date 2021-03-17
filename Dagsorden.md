@@ -4,9 +4,8 @@
 # Torsdag 18/03-2021
 **Dagsorden**
 
-* Vi mødes kl 
-* Der arbejdes videre med feedback fra reviewerne og vejleder.
-* Eventuelt planlægges et møde Fredag. 
+* Vi mødes kl 16:15
+* Der aftales lektier til på fredag. 
 
 ***
 # Onsdag 17/03-2021
