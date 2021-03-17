@@ -6,7 +6,7 @@
 
 **Tidspunkt:** 12:15.
 
-**Fraværende:** 1. Mikkel: Uvis af hvilken årsag  2.Phu: Pga sygdom.  
+**Fraværende:** 1. Mikkel: Uvist af hvilken årsag,  2. Phu: Pga sygdom.  
 
 **Dagsorden:**
 Arbejde på inceptionsdokumentet-feedback modtaget fra reviewerne. Planlægge næste møde
