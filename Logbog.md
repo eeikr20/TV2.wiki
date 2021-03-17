@@ -1,5 +1,19 @@
 # Velkommen til logbogen.
 
+## Onsdag 17/03-2021 (Uge 11)
+
+**Sted**: Discord
+
+**Tidspunkt:** 12:15.
+
+**Fraværende:** 1. Mikkel: Uvis af hvilken årsag  2.Phu: Pga sygdom.  
+
+**Dagsorden:**
+Arbejde på inceptionsdokumentet-feedback modtaget fra reviewerne. Planlægge næste møde
+
+**Referat:**
+Der blev arbejdet med dele af feedback. 
+
 ## Torsdag 11/03-2021 (Uge 10)
 
 **Sted**: Discord
