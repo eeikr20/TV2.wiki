@@ -6,6 +6,7 @@
 
 * Vi mødes kl 16:15
 * Der aftales lektier til på fredag. 
+* Eventuelt planlægges et møde til Fredag.
 
 ***
 # Onsdag 17/03-2021
