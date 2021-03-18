@@ -6,12 +6,12 @@
 
 **Tidspunkt:** 16:15.
 
-**Fraværende:** 
+**Fraværende:** Danny: Fraværet blev meddelt før mødet. 
 
 **Dagsorden:**
 Arbejde på inceptionsdokument, tildele lektier. 
 
-**Referat:**
+**Referat:** Reviewet blev gennemgået med projektgruppen og der blev tildelt lektier. 
 
 
 ## Onsdag 17/03-2021 (Uge 11)
