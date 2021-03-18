@@ -1,5 +1,19 @@
 # Velkommen til logbogen.
 
+## Torsdag 18/03-2021 (Uge 11)
+
+**Sted**: Discord
+
+**Tidspunkt:** 16:15.
+
+**Fraværende:** 
+
+**Dagsorden:**
+Arbejde på inceptionsdokument, tildele lektier. 
+
+**Referat:**
+
+
 ## Onsdag 17/03-2021 (Uge 11)
 
 **Sted**: Discord
