@@ -3,7 +3,7 @@
 # Fredag 19/03-2021
 **Dagsorden**
 
-* Vi mødes kl ... 
+* Vi mødes kl 13:00 
 * Kigger på det sidste i inceptionsdokumentet.
 * Der gøres klar til aflevering. 
 
