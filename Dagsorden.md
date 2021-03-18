@@ -1,6 +1,13 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Fredag 19/03-2021
+**Dagsorden**
 
+* Vi mødes kl ... 
+* Kigger på det sidste i inceptionsdokumentet.
+* Der gøres klar til aflevering. 
+
+***
 # Torsdag 18/03-2021
 **Dagsorden**
 
