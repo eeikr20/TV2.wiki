@@ -1,5 +1,16 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Tirsdag 23/02-2021
+**Dagsorden til vejledermøde**
+
+Referent: Fatma Mondher Al-Beidhany, Ordstyrer: Mikkel Duus
+* Status 
+* Igangsættelse af Elaborationsfasen.  
+* kommende arbejde
+* Næste møde
+
+***
+
 # Fredag 19/03-2021
 **Dagsorden**
 
