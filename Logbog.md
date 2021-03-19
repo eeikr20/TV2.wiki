@@ -11,7 +11,7 @@
 **Dagsorden:**
 Arbejde på inceptionsdokument, aflevere dokumentet. 
 
-**Referat:** Der blev kigget på dokumentet en sidste, der blev afleveret.  
+**Referat:** Der blev kigget på dokumentet en sidste gang, der blev afleveret.  
 
 ## Torsdag 18/03-2021 (Uge 11)
 
