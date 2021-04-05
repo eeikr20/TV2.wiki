@@ -1,6 +1,6 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
-# Tirsdag 23/03-2021
+# Tirsdag 06/04-2021
 **Dagsorden til vejledermøde**
 
 Referent: Fatma Mondher Al-Beidhany, Ordstyrer: Mikkel Duus
