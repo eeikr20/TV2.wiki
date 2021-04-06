@@ -1,5 +1,24 @@
 # Velkommen til logbogen.
 
+
+## Tirsdag 06/04-2021 (Uge 14)
+**Sted**: Discord/Teams
+
+**Tidspunkt:** 11:00 til vejledermøde.
+
+**Fraværende:** ingen 
+
+**Dagsorden:**
+Vejledermøde, Spørgsmål til TV2.
+
+**Referat (Fatma):** Elaborationsfasen Fra Lones synsvinkel: 
+Der arbejdes videre på det vi har lært, viden fra GSE (krav, analyse, design og implementering), "Test" når vi måske ikke at have med. Inden midtvejsseminaret (20 april) skal alle punkterne færdiggøres og der skal afleveres. 
+Vi kan starte med krav (spørgsmål til tv2 og kravspecifikation) 
+Parallelt med krav og analyse kan vi arbejde med kodeskelletet. Vi kan samtidig med at arbejde med krav sætte kodeomgivelserne på plads, så at vi er klar når vi når til implementeringsdelen. 
+I første iteration skal der ikke laves database. Systemet gemmer data i en database, men der er fokus på forretningsklasserne i første iteration. For hver gang vi laver en klasse i java laves der en tabel i sql (man kommer til at køre frem og tilbage mellem objekter og tabeller i sql).  
+Vi skal hele vejen igennem til kode i første iteration, med de brugsmønster vi har udvalgt. 
+
+
 ## Fredag 19/03-2021 (Uge 11)
 
 **Sted**: Discord
