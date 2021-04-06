@@ -70,9 +70,9 @@ Efter lockdown:
 |------------------------------|---------------|------------|
 | Patrick Andersen             |               |            |
 | Eesha Asim Choudhry Ikram    |               |            |
-| Fatma Mondher Al-Beidhany    |               |      x     |
-| Mikkel Duus Normann Hansen   |    x          |            |
-| Dinh Phu Luu                 |               |            |
+| Fatma Mondher Al-Beidhany    |               |            |
+| Mikkel Duus Normann Hansen   |               |      x     |
+| Dinh Phu Luu                 |    x          |            |
 | Danny Hoang-Nguyen Ly        |               |            | 
    
    * Hver eneste møde beskrives i gruppens logbog. Både vejledermøder og arbejdsmøder. Hver arbejdsdag betragtes som mindst et arbejdsmøde. Rollen som 
