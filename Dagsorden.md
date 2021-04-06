@@ -3,7 +3,7 @@
 # Tirsdag 06/04-2021
 **Dagsorden til vejledermøde**
 
-Referent: Fatma Mondher Al-Beidhany, Ordstyrer: Mikkel Duus
+Referent: Dinh Phu Luu, Ordstyrer: Mikkel Duus
 * Status 
 * Igangsættelse af Elaborationsfasen.  
 * kommende arbejde
