@@ -6,7 +6,7 @@
 Referent: Danny, Ordstyrer: Phu
 * Status 
 *   
-* Midvejsseminar?
+* Midtvejsseminar?
 * Kommende arbejde
 
 ***
