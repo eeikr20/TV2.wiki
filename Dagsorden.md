@@ -3,6 +3,17 @@
 # Tirsdag 06/04-2021
 **Dagsorden til vejledermøde**
 
+Referent: , Ordstyrer: Dinh Phu Luu
+* Status 
+*   
+* 
+* 
+
+***
+
+# Tirsdag 06/04-2021
+**Dagsorden til vejledermøde**
+
 Referent: Dinh Phu Luu, Ordstyrer: Mikkel Duus
 * Status 
 * Igangsættelse af Elaborationsfasen.  
