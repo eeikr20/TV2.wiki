@@ -1,6 +1,6 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
-# Tirsdag 06/04-2021
+# Tirsdag 13/04-2021
 **Dagsorden til vejledermøde**
 
 Referent: Danny, Ordstyrer: Phu
