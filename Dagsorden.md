@@ -3,7 +3,7 @@
 # Tirsdag 06/04-2021
 **Dagsorden til vejledermøde**
 
-Referent: , Ordstyrer: Dinh Phu Luu
+Referent: Danny, Ordstyrer: Phu
 * Status 
 *   
 * 
