@@ -5,8 +5,8 @@
 
 Referent: Danny, Ordstyrer: Phu
 * Status 
-*   
-* Midtvejsseminar? Aflevering?
+* Hvad skal koden kunne? (Tomme funktioner?)  
+* Midtvejsseminar? Hvad skal afleveringen indeholde? (kode? rapport?)
 * Kommende arbejde
 
 ***
