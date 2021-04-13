@@ -9,7 +9,7 @@
 **Fraværende:** ingen 
 
 **Dagsorden:**
-Sprint planlægning, 
+Sprint planlægning (Sprint backlog),  
 
 **Referat (Danny):**  
 
