@@ -12,6 +12,22 @@
 Sprint planlægning (Sprint backlog),  
 
 **Referat (Danny):**  
+Vi skal lave en arbejdsfordeling
+Vi skal have en bedre plan, vi kan lave en sprint backlog eller trello 
+Bestemme en scrummaster, productowner, lave daily meetings. Sprint reviews. 
+Kigge på MoSCoW, den er ikke specifik nok til at kunne arbejdefordele 
+Tale om fysisk fremmøde 
+Kigge på sprint backloggen fra eNjoy 
+Backlog består af:
+Tid, Status, Kategori, MoSCoW
+Første iteration afleveres den 27. april 
+Lave et udkast til projektrapporten 
+Det minimale til rapporten, er det vi skal aflevere. Mindst lave det minimale der skal laves til rapporten i denne her iteration 
+Ingen krav på afleveringen af første iteration, det er hvad vi vil have feedback på
+Detaljeret krav, analyse, design og implementering skal vi have med 
+Seminnarmødet foregår online, men det vil være en god idé hvis vi mødtes til projektarbejde på dagen. 
+
+ 
 
 ## Tirsdag 06/04-2021 (Uge 14)
 **Sted**: Discord/Teams
