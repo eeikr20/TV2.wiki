@@ -1,6 +1,18 @@
 # Velkommen til logbogen.
 
 
+## Tirsdag 13/04-2021 (Uge 15)
+**Sted**: Discord/Teams
+
+**Tidspunkt:** 11:00 til vejledermøde.
+
+**Fraværende:** ingen 
+
+**Dagsorden:**
+Sprint planlægning, 
+
+**Referat (Danny):**  
+
 ## Tirsdag 06/04-2021 (Uge 14)
 **Sted**: Discord/Teams
 
