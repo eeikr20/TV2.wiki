@@ -1,5 +1,13 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Torsdag 15/04-2021 Kl. 12:00
+
+* Få sat rapporten op
+* Påbegynde kode. 
+* Vejledning fysisk?
+
+***
+
 # Tirsdag 13/04-2021
 **Dagsorden til vejledermøde**
 
