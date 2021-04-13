@@ -9,7 +9,7 @@
 **Fraværende:** ingen 
 
 **Dagsorden:**
-Sprint planlægning (Sprint backlog),   
+Sprint planlægning (Sprint backlog), Begynde på at skrive rapport udkast (krav, design, analyse, implementering)   
 
 **Referat (Danny):**  
 Vi skal lave en arbejdsfordeling
