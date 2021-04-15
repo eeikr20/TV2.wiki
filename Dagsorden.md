@@ -2,8 +2,11 @@
 
 # Torsdag 20/04-2021 Kl. 
 
-* 
-* 
+* Mødes vi eller ikke 
+* Status på hvad vi er nået til 
+* Feedback på inceptionsdokumentet
+* Overordnet krav(Hvor meget skal vi have med? Resume eller alle diagrammerne)
+* Kommende arbejde (Begynde kodningen)
 
 ***
 
