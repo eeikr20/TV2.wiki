@@ -2,6 +2,7 @@
 
 # Torsdag 20/04-2021 Kl. 
 Ordstyrer: Danny, Referent Patrick
+* Mødes kl 9:15
 * Mødes vi eller ikke 
 * Status på hvad vi er nået til 
 * Feedback på inceptionsdokumentet
