@@ -68,12 +68,12 @@ Efter lockdown:
    
 | Navn               |   Referant              |  Ordstyrer |
 |------------------------------|---------------|------------|
-| Patrick Andersen             |               |            |
+| Patrick Andersen             |        x      |            |
 | Eesha Asim Choudhry Ikram    |               |            |
 | Fatma Mondher Al-Beidhany    |               |            |
 | Mikkel Duus Normann Hansen   |               |            |
-| Dinh Phu Luu                 |               |      x     |
-| Danny Hoang-Nguyen Ly        |       x       |            | 
+| Dinh Phu Luu                 |               |            |
+| Danny Hoang-Nguyen Ly        |               |       x    | 
    
    * Hver eneste møde beskrives i gruppens logbog. Både vejledermøder og arbejdsmøder. Hver arbejdsdag betragtes som mindst et arbejdsmøde. Rollen som 
      logbogs-skriver følger det forudfremstillede skema:
