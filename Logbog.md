@@ -12,12 +12,12 @@
 Gennemgang af lektier fra sidst. Tildele lektier til næste gang. 
 
 **Referat:** Lektier til næste gang vi mødes:
-Phu: Skrive kommentarar til analysedelen i rapporten. 
-Patrick: Analysesekvensdiagrammet 
-Danny: UP 
-Fatma: Rette Formål (tilføje og rette på indledning) 
-Eesha: Scrum 
-Mikkel: Resumé af afsnit 3 fra inceptionsdokumentet ind i rapporten. 
+Phu: Skrive kommentarar til analysedelen i rapporten, 
+Patrick: Analysesekvensdiagrammet, 
+Danny: UP, 
+Fatma: Rette Formål (tilføje og rette på indledning), 
+Eesha: Scrum, 
+Mikkel: Resumé af afsnit 3 fra inceptionsdokumentet ind i rapporten, 
 
 ## Tirsdag 13/04-2021 (Uge 15)
 **Sted**: Discord/Teams
