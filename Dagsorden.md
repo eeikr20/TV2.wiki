@@ -1,7 +1,7 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
 # Torsdag 20/04-2021 Kl. 
-
+Ordstyrer: Danny, Referent Patrick
 * Mødes vi eller ikke 
 * Status på hvad vi er nået til 
 * Feedback på inceptionsdokumentet
