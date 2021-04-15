@@ -11,8 +11,7 @@
 **Dagsorden:**
 Gennemgang af lektier fra sidst. Tildele lektier til næste gang. 
 
-**Referat:** 
-**Lektier til næste gang vi mødes:**
+**Referat:** Lektier til næste gang vi mødes:**
 Phu: Skrive kommentarar til analysedelen i rapporten. 
 Patrick: Analysesekvensdiagrammet 
 Danny: UP 
