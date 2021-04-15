@@ -1,6 +1,6 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
-# Torsdag 20/04-2021 Kl. 
+# Torsdag 20/04-2021 
 Ordstyrer: Danny, Referent Patrick
 * Mødes kl 9:15
 * Mødes vi eller ikke fysisk
