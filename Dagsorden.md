@@ -3,7 +3,7 @@
 # Torsdag 20/04-2021 
 Ordstyrer: Danny, Referent Patrick
 * Mødes kl 9:15 på skolen
-* Gruppemedlemmerne møder ind på, hvis man har negativ test. 
+* Gruppemedlemmerne møder ind, hvis man har negativ test. 
 * Medlemmer med negativ test kommunikerer vi med over discord/teams
 * Status på hvad vi er nået til 
 * Feedback på inceptionsdokumentet
