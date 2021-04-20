@@ -1,6 +1,6 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
-# Torsdag 20/04-2021 
+# Tirsdag 20/04-2021 
 Ordstyrer: Danny, Referent Patrick
 * Mødes kl 9:15 på skolen
 * Gruppemedlemmerne møder ind, hvis man har negativ test. 
