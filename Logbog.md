@@ -1,6 +1,6 @@
 # Velkommen til logbogen.
 
-## Torsdag 20/04-2021 (Uge 16)
+## Tirsdag 20/04-2021 (Uge 16)
 
 **Sted**: Discord
 
