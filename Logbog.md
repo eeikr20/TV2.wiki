@@ -1,5 +1,18 @@
 # Velkommen til logbogen.
 
+## Torsdag 20/04-2021 (Uge 16)
+
+**Sted**: Discord
+
+**Tidspunkt:** 09:15.
+
+**Fraværende:** Mikkel deltager via discord, resten sidder i projektlokalet.  
+
+**Dagsorden:**
+Gennemgang af lektier fra sidst, vejledermøde, kode. 
+
+**Referat:**
+lektoer fra sidst blev gennemgået, kode rammen blev sat op 
 ## Torsdag 15/04-2021 (Uge 15)
 
 **Sted**: Discord
