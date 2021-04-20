@@ -2,11 +2,10 @@
 
 
 # Onsdag 21/04-2021 
-* Vi mødes kl 
-* 
-* 
-* 
-* 
+* Vi mødes kl 12:30
+* Implementering af BM01 og BM02
+* Få kigget på rapport (Hvad vil vi have feedback på).
+* Lektier til næste gang
 
 ***
 
