@@ -1,5 +1,15 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+
+# Onsdag 21/04-2021 
+* Vi mødes kl 
+* 
+* 
+* 
+* 
+
+***
+
 # Tirsdag 20/04-2021 
 Ordstyrer: Danny, Referent Patrick
 * Mødes kl 9:15 på skolen
