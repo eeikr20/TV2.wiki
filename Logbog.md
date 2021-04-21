@@ -13,21 +13,38 @@ Gennemgang af lektier fra sidst, vejledermøde, kode.
 
 **Referat:**
 lektier fra sidst blev gennemgået, kode rammen blev sat op 
+
 Lave et resume med ord, der beskriver diagrammerne
+
 Beskriv diagrammerne samt lægge diagrammerne ind i overordnet krav
+
 Fundamentale problemer med vores klassediagram siger Lone - sammenlign med diagrammet i eNjoy 
+
 Opdel vores system i lag
+
 Klasserne der er med i klassediagrammet i eNjoy, skal være noget som systemet skal handle om. Det er forretningsklasser
+
 Vores klassediagram skal have forretningsklasser, forretningsentiteter for TV2 
+
 Kontrollørklasse (Benævnes som kreditteringssystem)
+
 Kreditteringsystemet har et antal af programmer 
+
 Lav et klassediagram, hvor man kan se forbindelserne direkte associationer og kompositioner osv. 
+
 Lav analogier mellem eNJoy og vores system
-Admin systemklasse hvor man tjekker om Administrator eller Producer har adgang. Når producereren logger på får han rettigheder, når administrator logger ind får han rettigheder 
+
+Admin systemklasse hvor man tjekker om Administrator eller Producer har adgang. Når producereren logger på får han rettigheder, når administrator logger 
+ind får han rettigheder 
+
 Aktørerne skal ikke være controller for egne funktioner, Lone tænker at slå ind i en stor klasse og inde i klassen give adgang
+
 Ændre controller fra aktørcontroller til systemcontroller i stedet 
+
 Koble page til noget andet, kan sagtens tilføjes som associationer i stedet
+
 Bedre at bruge associationer frem for arv nogle gange
+
 De attributter, der har klasse som type, skal vi have en association eller komposition 
 
 
