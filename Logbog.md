@@ -1,5 +1,25 @@
 # Velkommen til logbogen.
 
+## Torsdag 21/04-2021 (Uge 16)
+
+**Sted**: Discord
+
+**Tidspunkt:** 12:30.
+
+**Fraværende:** Ingen  
+
+**Dagsorden:**
+Gennemgang af kode. Tildele lektier til næste gang. 
+
+**Referat:** Lektier til næste gang vi mødes:
+Phu: Skrive analysedelen i rapporten, 
+ Patrick: Skrive designdelen, 
+Danny: Skrive implementering, 
+ Fatma: ..., 
+Eesha: Faglig vidensgrundlag, 
+ Mikkel: Skrive implementering,(opdatering, verificering)
+
+
 ## Tirsdag 20/04-2021 (Uge 16)
 
 **Sted**: Discord
