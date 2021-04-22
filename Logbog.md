@@ -15,7 +15,7 @@ Gennemgang af kode. Tildele lektier til næste gang.
 Phu: Skrive analysedelen i rapporten, 
  Patrick: Skrive designdelen, 
 Danny: Skrive implementering, 
- Fatma: ..., 
+ Fatma: Implementering (Add cast, View credits, Create cast, Create Super user) 
 Eesha: Faglig vidensgrundlag, 
  Mikkel: Skrive implementering,(opdatering, verificering)
 
