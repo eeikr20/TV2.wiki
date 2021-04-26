@@ -1,6 +1,19 @@
 # Velkommen til logbogen.
 
-## Torsdag 21/04-2021 (Uge 16)
+## Torsdag 22/04-2021 (Uge 16)
+
+**Sted**: Discord
+
+**Tidspunkt:** 10:00.
+
+**Fraværende:** Ingen  
+
+**Dagsorden:**
+Mini-meeting til kodning 
+
+**Referat:** Der blev skrevet kode og koden blev testet.
+
+## Onsdag 21/04-2021 (Uge 16)
 
 **Sted**: Discord
 
