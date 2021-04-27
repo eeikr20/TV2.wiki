@@ -1,4 +1,16 @@
 # Velkommen til logbogen.
+## Mandag 26/04-2021 (Uge 17)
+
+**Sted**: Discord
+
+**Tidspunkt:** 16:00.
+
+**Fraværende:** Ingen  
+
+**Dagsorden:**
+Finpudsning af Rapport og kode, aflevere rapportudkast og kode.  
+
+**Referat:** Der blev lavet PP til midvejsseminaret, rapportudkast blev skrevet færdigt og afleveret samt kode.
 
 ## Torsdag 22/04-2021 (Uge 16)
 
