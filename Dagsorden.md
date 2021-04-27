@@ -1,6 +1,11 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
 
+# Torsdag 29/04-2021 
+* Vi mødes kl 12:30
+* Får afsluttet sprint og starter på ny sprint
+
+***
 # Onsdag 21/04-2021 
 * Vi mødes kl 12:30
 * Implementering af BM01 og BM02
