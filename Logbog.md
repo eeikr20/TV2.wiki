@@ -1,6 +1,6 @@
 # Velkommen til logbogen.
 
-## Mandag 27/04-2021 (Uge 17) (Midtvejsseminar)
+## Tirsdag 27/04-2021 (Uge 17) (Midtvejsseminar)
 
 **Sted**: Zoom
 
