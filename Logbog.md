@@ -2,16 +2,16 @@
 
 ## Torsdag 29/04-2021 (Uge 17) 
 
-**Sted**: Zoom
+**Sted**: Discord
 
 **Tidspunkt:** 12:30.
 
 **Fraværende:** Eesha (Skal opereres)  
 
 **Dagsorden:**
-Afslutte sprint (finpudsning af backlog), . 
+Afslutte sprint, . 
 
-**Referat:** Midtvejsseminar med klassen, kort møde efter seminaret til planlægning af næste møde.
+**Referat:** Afslutte sprint (finpudsning af backlog)
 
 ## Tirsdag 27/04-2021 (Uge 17) (Midtvejsseminar)
 
