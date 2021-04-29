@@ -1,5 +1,20 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Tirsdag 04/05-2021 Ordstyrer: Patrick, Referent: Eesha 
+* Vejledermøde
+* Vi mødes kl 10:00?
+* Status
+* Feedback fra seminaret 
+* Opdeling på controller? 
+* Kommende arbejde
+
+***
+
+# Mandag 03/05-2021 
+* Vi mødes kl 11:30
+* Får arbejdet på GUI
+
+***
 
 # Torsdag 29/04-2021 
 * Vi mødes kl 12:30
