@@ -120,7 +120,7 @@ Eesha: Scrum,
 **Fraværende:** ingen 
 
 **Dagsorden:**
-Sprint planlægning (Sprint backlog), Begynde på at skrive rapport udkast (krav, design, analyse, implementering)   
+Sprint planlægning (Sprint backlog), Begynde på at skrive rapport udkast (krav, design, analyse, implementering), lektier til næste gang.   
 
 **Referat (Danny):**  
 Vi skal lave en arbejdsfordeling
