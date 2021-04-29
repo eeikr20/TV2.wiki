@@ -41,7 +41,7 @@ Finpudsning af Rapport og kode, aflevere rapportudkast og kode.
 
 ## Torsdag 22/04-2021 (Uge 16)
 
-**Sted**: Discord
+**Sted**: Discord (Fatma og Patrick mødtes til kodning)
 
 **Tidspunkt:** 10:00.
 
