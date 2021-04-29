@@ -1,4 +1,18 @@
 # Velkommen til logbogen.
+
+## Mandag 27/04-2021 (Uge 17) (Midtvejsseminar)
+
+**Sted**: Zoom
+
+**Tidspunkt:** 09:00.
+
+**Fraværende:** Ingen  
+
+**Dagsorden:**
+Midtvejsseminar. 
+
+**Referat:** Midtvejsseminar med klassen, kort møde efter seminaret til planlægning af næste møde. 
+
 ## Mandag 26/04-2021 (Uge 17)
 
 **Sted**: Discord
