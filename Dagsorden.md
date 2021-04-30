@@ -3,7 +3,7 @@
 # Tirsdag 04/05-2021 
 Ordstyrer: Patrick, Referent: Eesha 
 * Vejledermøde
-* Vi mødes kl 10:00
+* Vi mødes kl 10:00 på universitetet
 * Status
 * Feedback fra seminaret 
 * Opdeling på controller? 
