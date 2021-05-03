@@ -9,7 +9,7 @@
 **Fraværende:** Eesha (Skal opereres)  
 
 **Dagsorden:**
-Afslutte sprint, . 
+Afslutte sprint, opstarte på nyt sprint. 
 
 **Referat:** Afslutte sprint (finpudsning af backlog)
 
