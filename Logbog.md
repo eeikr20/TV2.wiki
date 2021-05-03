@@ -1,5 +1,19 @@
 # Velkommen til logbogen.
 
+## Mandag 03/05-2021 (Uge 18) 
+
+**Sted**: Discord
+
+**Tidspunkt:** 11:30.
+
+**Fraværende:** Danny (havde meddelt fravær dagen før).  
+
+**Dagsorden:**
+GUI. 
+
+**Referat:** 
+Der blev lavet GUI
+
 ## Torsdag 29/04-2021 (Uge 17) 
 
 **Sted**: Discord
