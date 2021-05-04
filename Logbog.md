@@ -34,7 +34,7 @@ Skal også skrives i backlog.
 GUI. 
 
 **Referat:** 
-Der blev lavet GUI
+Påbegyndt GUI
 
 ## Torsdag 29/04-2021 (Uge 17) 
 
