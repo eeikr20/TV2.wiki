@@ -1,5 +1,27 @@
 # Velkommen til logbogen.
 
+## Tirsdag 04/05-2021 (Uge 18) 
+
+**Sted**: Discord og uni
+
+**Tidspunkt:** 11:00.
+
+**Fraværende:** Danny (har migræne). Eesha og Mikkel joinede online
+
+**Dagsorden:**
+GUI. 
+
+**Referat:** 
+Godt vi havde arbejdet med kontrollen
+Snakket lidt om Persistensen 
+Fokuser på brugergrænseflade nu og efter database
+Næste uge snakker vi database igennem med lone mere detaljeret.
+Kigge på sekvensdiagrammet.
+Gå de forskellige diagrammer igennem og ret eventuelle fejl.
+Der skal også laves en test i denne iteration (unit og brugsmønstre test(funktionel/systemtest) for at have en test case i rapporten. 
+Skal også skrives i backlog.
+
+
 ## Mandag 03/05-2021 (Uge 18) 
 
 **Sted**: Discord
