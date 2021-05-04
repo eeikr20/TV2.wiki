@@ -1,5 +1,14 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Tirsdag 05/05-2021 
+
+* Vi mødes kl: 09:00
+* GUI
+* Opstart på Database
+
+
+***
+
 # Tirsdag 04/05-2021 
 Ordstyrer: Patrick, Referent: Eesha 
 * Vejledermøde
