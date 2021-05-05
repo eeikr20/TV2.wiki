@@ -1,10 +1,19 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+
+# ??dag 0?/05-2021 
+
+* Vi mødes kl: ?
+* Måske Database
+
+
+***
+
 # Onsdag 05/05-2021 
 
 * Vi mødes kl: 09:00
 * GUI
-* Opstart på Database
+* Måske opstart på Database
 
 
 ***
