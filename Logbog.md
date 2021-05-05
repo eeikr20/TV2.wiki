@@ -1,5 +1,18 @@
 # Velkommen til logbogen.
 
+## Onsdag 05/05-2021 (Uge 18) 
+
+**Sted**: Discord 
+
+**Tidspunkt:** 9:00.
+
+**Dagsorden:**
+GUI. 
+
+**Referat:** 
+Vi arbejde med at få skifte scener med GUI. 
+
+
 ## Tirsdag 04/05-2021 (Uge 18) 
 
 **Sted**: Discord og uni
