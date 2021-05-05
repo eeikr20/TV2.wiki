@@ -9,7 +9,7 @@
 # Fredag 07/05-2021 
 
 * Vi mødes kl: 10:00
-* Opsamling af GUI og starte på Database
+* Opsamling af GUI og påbegynde på Databasen
 
 
 ***
