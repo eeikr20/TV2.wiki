@@ -7,7 +7,7 @@
 **Tidspunkt:** 10:00.
 
 **Dagsorden:**
-Arbejde videre på gui og database 
+Arbejde videre på gui og database. Prøve at lave nogle test.
 
 **Referat:** 
 ...
