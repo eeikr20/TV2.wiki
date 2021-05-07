@@ -4,7 +4,7 @@
 # ??dag 0?/05-2021 
 
 * Vi mødes kl: ?
-* Måske Database
+* 
 
 # Fredag 07/05-2021 
 
