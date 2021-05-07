@@ -1,10 +1,12 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
 
-# ??dag 0?/05-2021 
-
-* Vi mødes kl: ?
-* 
+# Tirsdag 11/05-2021 
+Ordstyrer: Eesha, Referent: Fatma 
+* Vejledermøde
+* Vi mødes fysisk på Universitetet kl: 10:00
+* Status
+* Kommende arbejde
 
 # Fredag 07/05-2021 
 
