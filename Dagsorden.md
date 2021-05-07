@@ -3,8 +3,8 @@
 
 # Tirsdag 11/05-2021 
 Ordstyrer: Eesha, Referent: Fatma 
-* Vejledermøde
 * Vi mødes fysisk på Universitetet kl: 10:00
+* Vejledermøde
 * Status
 * Kommende arbejde
 
