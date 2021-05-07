@@ -1,5 +1,18 @@
 # Velkommen til logbogen.
 
+## Tirsdag 11/05-2021 (Uge 19) 
+
+**Sted**: Uni 
+
+**Tidspunkt:** 10:00.
+
+**Dagsorden:**
+Arbejde videre på gui og database 
+
+**Referat:** 
+...
+
+
 ## Fredag 07/05-2021 (Uge 18) 
 
 **Sted**: Discord 
