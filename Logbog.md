@@ -1,5 +1,17 @@
 # Velkommen til logbogen.
 
+## Fredag 07/05-2021 (Uge 18) 
+
+**Sted**: Discord 
+
+**Tidspunkt:** 10:00.
+
+**Dagsorden:**
+Opsamling på GUI. Opstart på database 
+
+**Referat:** 
+Opsamling på de sidste screens i GUI. Sekvensdiagrammerne er blevet mere detaljeret. 
+
 ## Onsdag 05/05-2021 (Uge 18) 
 
 **Sted**: Discord 
@@ -10,7 +22,7 @@
 GUI. 
 
 **Referat:** 
-Vi arbejde med at få skifte scener med GUI. 
+Vi arbejder med at få skiftet scener med GUI. 
 
 
 ## Tirsdag 04/05-2021 (Uge 18) 
