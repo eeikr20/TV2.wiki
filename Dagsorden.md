@@ -2,9 +2,11 @@
 
 # Tirsdag 18/05-2021
 Ordstyrer: Eesha, Referent: Fatma 
-* Vi mødes fysisk på Universitetet kl: 
+* Vi mødes fysisk på Universitetet kl: 10:30
 * Vejledermøde
 * Status
+* Skal det fremgå i koden hvordan vi skaber vores tabeller? 
+* Persistens?
 * Kommende arbejde
 * Arbejde videre med database efter vejledermødet. 
 
