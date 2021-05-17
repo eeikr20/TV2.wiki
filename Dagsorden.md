@@ -1,10 +1,17 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Tirsdag 18/05-2021
+Ordstyrer: Eesha, Referent: Fatma 
+* Vi mødes fysisk på Universitetet kl: 
+* Vejledermøde
+** Status
+** Kommende arbejde
+
 # Mandag 17/05-2021 
 * Database 
 * Vi mødes online kl 10:30
 
-# Tirsdag 11/05-2021 
+# Tirsdag 11/05-2021 AFLYST
 Ordstyrer: Eesha, Referent: Fatma 
 * Vi mødes fysisk på Universitetet kl: 10:00
 * Vejledermøde
