@@ -14,7 +14,7 @@ Ordstyrer: Eesha, Referent: Fatma
 # Tirsdag 11/05-2021 AFLYST
 Ordstyrer: Eesha, Referent: Fatma 
 * Vi mødes fysisk på Universitetet kl: 10:00
-* Vejledermøde
+* Vejledermøde AFLYST
 * Status
 * Kommende arbejde
 
