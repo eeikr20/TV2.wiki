@@ -1,5 +1,17 @@
 # Velkommen til logbogen.
 
+## Mandag 17/05-2021 (Uge 20) 
+
+**Sted**: Discord 
+
+**Tidspunkt:** 10:30.
+
+**Dagsorden:**
+Arbejde på database og ER diagrammer.
+
+**Referat:** 
+Der blev kigget på ER diagrammet og database.
+
 ## Tirsdag 11/05-2021 (Uge 19) 
 
 **Sted**: Uni 
@@ -7,10 +19,10 @@
 **Tidspunkt:** 10:00.
 
 **Dagsorden:**
-Arbejde videre på gui og database. Prøve at lave nogle test.
+Arbejde videre på gui og database.
 
 **Referat:** 
-...
+Der blev kigget på GUI, alle fik connected deres databaser til intelliJ
 
 
 ## Fredag 07/05-2021 (Uge 18) 
