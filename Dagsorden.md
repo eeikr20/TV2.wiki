@@ -4,8 +4,9 @@
 Ordstyrer: Eesha, Referent: Fatma 
 * Vi mødes fysisk på Universitetet kl: 
 * Vejledermøde
-** Status
-** Kommende arbejde
+* Status
+* Kommende arbejde
+* Arbejde videre med database efter vejledermødet. 
 
 # Mandag 17/05-2021 
 * Database 
