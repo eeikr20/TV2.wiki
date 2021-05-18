@@ -1,5 +1,36 @@
 # Velkommen til logbogen.
 
+## Tirsdag 18/05-2021 (Uge 20) 
+
+**Sted**: Universitetet (Møde med Lone Fysisk)
+
+**Tidspunkt:** 10:30. Vejledermøde kl 11:15.
+
+**Dagsorden:**
+Arbejde på database. Holde vejleder møde. 
+
+**Referat:** 
+(Fatma)
+Status:
+Spørgsmål vedrøreden server: vi har ikke en server til rådighed, Vi kan bare connect til databaser på de enkle computer. Vi skal bare aflevere en script til databasen. 
+
+Spørgsmål password og brugernavn: Husk at skrive en lille brugervejledning. 
+
+Spørgsmål om at have  kaldene i javafilen:  “Scriptet” skal bruges til oprette databasen. Man kan godt bruge vores metode, men husk at lave vejledning til hvordan vi opretter databasen i vores program, husk at detaljere det i database-delen i rapporten.
+
+Spørgsmål vedrørende persistens mekanismen: der er en enkel database-klasse. 
+
+Vejledning vedrørende persistens
+
+Persistens-klassen og mapper: Der er blevet lavet en persistens klasse, stedet for at persistens klasser tager sig af det hele, er der mapper der tager sig det konkrete SQL til denne klasse. Så hver klasse har sin egen database klasse. Der findes hieraki af persistens mapper; Absrakt (Database Logik), ADB-mapper (database logik), Produktdeskription (indeholder foretningslogik)
+En minimums løsning kan være at få skabt de klasser der indeholder de forskellige databaser. Det er godt at danne sig et overblik over sit framework til ens. 
+
+Man vil befolke objekt-modellen med de mest søgte produkter og hiver dem op i hukommelsen, så man har en kopi i databasen i hukommelsen. proxy er et objekt der ikke indeholder noget, men henviser til noget ned i databasen. 
+
+Databasen er den persistente. 
+
+Vi kan altid sende Lone dele af vores arbejde til hurtig feedback, men vi skal huske at uddybe vores spørgsmål. 
+
 ## Mandag 17/05-2021 (Uge 20) 
 
 **Sted**: Discord 
