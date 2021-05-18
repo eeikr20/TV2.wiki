@@ -1,5 +1,9 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Fredag 21/05-2021 
+* Database 
+* Rapport 
+
 # Tirsdag 18/05-2021
 Ordstyrer: Eesha, Referent: Fatma 
 * Vi mødes fysisk på Universitetet kl: 10:30
