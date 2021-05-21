@@ -1,5 +1,30 @@
 # Velkommen til logbogen.
 
+## Tirsdag 25/05-2021 (Uge 21) 
+
+**Sted**: Uni 
+
+**Tidspunkt:** .
+
+**Dagsorden:**
+Vejledermøder og arbejde videre med database og rapport.
+
+**Referat:** 
+Regeret der blev taget under vejledermødet:
+
+## Fredag 21/05-2021 (Uge 20) 
+
+**Sted**: Uni 
+
+**Tidspunkt:** 10:30.
+
+**Dagsorden:**
+Arbejde på rapport og database.
+
+**Referat:** 
+Merged database og gui i main, arbejdede videre med databasen og med rapporten. 
+
+
 ## Tirsdag 18/05-2021 (Uge 20) 
 
 **Sted**: Universitetet (Møde med Lone Fysisk)
