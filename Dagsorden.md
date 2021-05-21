@@ -1,6 +1,7 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
 # Fredag 21/05-2021 
+* Vi mødes fysisk på universitetet kl 10:30
 * Database 
 * Rapport 
 
