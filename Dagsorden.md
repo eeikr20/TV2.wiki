@@ -2,14 +2,17 @@
 
 # Tirsdag 25/05-2021
 Ordstyrer: Fatma, Referent: Mikkel 
-* Vi mødes fysisk på Universitetet kl: ???
+* Vi mødes fysisk på Universitetet kl: 10:30
 * Vejledermøde
 * Status
-* 
-* 
+* Persistens (Vi har lagt intet fra databasen i programmet)
 * Kommende arbejde
 * Arbejde videre med database og rapport efter vejledermødet.
 
+# Mandag 24/05-2021 
+* Vi mødes kl 10:30 på discord 
+* Database 
+* Rapport 
 
 # Fredag 21/05-2021 
 * Vi mødes fysisk på universitetet kl 10:30
