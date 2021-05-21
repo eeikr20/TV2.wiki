@@ -69,9 +69,9 @@ Efter lockdown:
 | Navn               |   Referant              |  Ordstyrer |
 |------------------------------|---------------|------------|
 | Patrick Andersen             |               |            |
-| Eesha Asim Choudhry Ikram    |               |      x     |
-| Fatma Mondher Al-Beidhany    |        x      |            |
-| Mikkel Duus Normann Hansen   |               |            |
+| Eesha Asim Choudhry Ikram    |               |            |
+| Fatma Mondher Al-Beidhany    |               |      x     |
+| Mikkel Duus Normann Hansen   |       x       |            |
 | Dinh Phu Luu                 |               |            |
 | Danny Hoang-Nguyen Ly        |               |            | 
    
