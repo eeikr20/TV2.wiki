@@ -1,5 +1,16 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Tirsdag 25/05-2021
+Ordstyrer: Fatma, Referent: Mikkel 
+* Vi mødes fysisk på Universitetet kl: ???
+* Vejledermøde
+* Status
+* 
+* 
+* Kommende arbejde
+* Arbejde videre med database og rapport efter vejledermødet.
+
+
 # Fredag 21/05-2021 
 * Vi mødes fysisk på universitetet kl 10:30
 * Database 
