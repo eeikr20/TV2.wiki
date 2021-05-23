@@ -6,6 +6,8 @@
 
 **Tidspunkt:** 10:30.
 
+**Fraværende:** Mikkel pga sygdom
+
 **Dagsorden:**
 Arbejde på rapport og database.
 
