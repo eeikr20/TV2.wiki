@@ -1,5 +1,35 @@
 # Velkommen til logbogen.
 
+## Tirsdag 25/05-2021 (Uge 21) 
+
+**Sted**: Uni
+
+**Tidspunkt:** 10:30.
+
+**Dagsorden:**
+Koble alle til database og skrive en vejledning til det.
+Diagrammer skal være færdige.
+Det sidste GUI på plads.
+Udfør test som det sidste.
+Skriv det sidste af rapporten, evt. dele det op
+Planlægning af næste møde (helst fysisk)
+
+
+**Referat:** 
+Der blev kigget på ER diagrammet og database.
+
+## Mandag 24/05-2021 (Uge 21) 
+
+**Sted**: Discord 
+
+**Tidspunkt:** 10:30.
+
+**Dagsorden:**
+Arbejde på database og diagrammer.
+
+**Referat:** 
+Der blev kigget på ER diagrammet og database.
+
 ## Fredag 21/05-2021 (Uge 20) 
 
 **Sted**: Uni 
