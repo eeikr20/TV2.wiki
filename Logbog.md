@@ -6,6 +6,8 @@
 
 **Tidspunkt:** 10:30.
 
+**Fraværende:** Ingen (Mikkel deltager via discord)
+
 **Dagsorden:**
 Koble alle til database og skrive en vejledning til det.
 
