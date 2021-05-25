@@ -23,7 +23,7 @@ Planlægning af næste møde (helst fysisk)
 
 
 **Referat:** 
-...
+Snakkede med Lone om Unit test og om vores database.
 
 ## Mandag 24/05-2021 (Uge 21) 
 
