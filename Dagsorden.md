@@ -1,5 +1,10 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Fredag 28/05-2021 
+* Vi mødes kl 10:30 på Universitetet 
+* Rapport (Konklusion)
+* Fatma: Diskussion, procesevaluering. Danny: Implementering (måske database). Phu: Analyse, Diagrammer. Eesha: Perspektivering, Resumé. Patrick: Test. Mikkel: Hjælpe Phu med diagrammer.  
+
 # Tirsdag 25/05-2021
 Ordstyrer: Fatma, Referent: Mikkel 
 * Vi mødes fysisk på Universitetet kl: 10:30
