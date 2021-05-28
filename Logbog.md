@@ -1,5 +1,17 @@
 # Velkommen til logbogen.
 
+## Fredag 28/05-2021 (Uge 21) 
+
+**Sted**: Universitetet
+
+**Tidspunkt:** 11:00.
+
+**Dagsorden:**
+Færdiggøre de sidste dele i rapporten.
+
+**Referat:** 
+Der blev skrevet konklusion.
+
 ## Tirsdag 25/05-2021 (Uge 21) 
 
 **Sted**: Uni
