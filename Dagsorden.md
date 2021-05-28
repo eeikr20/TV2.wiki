@@ -1,5 +1,10 @@
 **Her skriver I hvad dagsordenen er for næste gang vi mødes**
 
+# Søndag 30/05-2021 
+* Vi mødes kl 16:00 på Universitetet 
+* Læse rapporten igennem og send. 
+
+
 # Fredag 28/05-2021 
 * Vi mødes kl 10:30 på Universitetet 
 * Rapport (Konklusion)
