@@ -6,11 +6,13 @@
 
 **Tidspunkt:** 16:00.
 
+**Fraværende:** Mikkel arbejdede hjemmefra pga anfald. 
+
 **Dagsorden:**
-Færdiggøre de sidste dele i rapporten.
+Færdiggøre de sidste dele i rapporten. 
 
 **Referat:** 
-Der blev tilføjet og ordnet en del ting.
+Der blev tilføjet og ordnet en del ting. Rapporten blev afleveret. 
 
 ## Fredag 28/05-2021 (Uge 21) 
 
