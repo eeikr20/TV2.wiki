@@ -1,6 +1,6 @@
 # Velkommen til logbogen.
 
-## Søndag 39/05-2021 (Uge 21) 
+## Søndag 30/05-2021 (Uge 21) 
 
 **Sted**: Universitetet
 
