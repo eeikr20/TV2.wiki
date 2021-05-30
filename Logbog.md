@@ -1,5 +1,17 @@
 # Velkommen til logbogen.
 
+## Søndag 39/05-2021 (Uge 21) 
+
+**Sted**: Universitetet
+
+**Tidspunkt:** 16:00.
+
+**Dagsorden:**
+Færdiggøre de sidste dele i rapporten.
+
+**Referat:** 
+Der blev tilføjet og ordnet en del ting.
+
 ## Fredag 28/05-2021 (Uge 21) 
 
 **Sted**: Universitetet
